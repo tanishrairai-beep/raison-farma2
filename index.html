@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raisons Pharma | Market Research Ventures</title>
+    <style>
+        :root {
+            --primary: #0A2342;
+            --accent: #00B4D8;
+            --light: #F4F7F6;
+            --text: #333;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text);
+            margin-left: 2rem;
+            font-weight: 500;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1a3c63 100%);
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            opacity: 0.9;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 4rem 5%;
+            background: var(--light);
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary);
+        }
+
+        /* Methodology */
+        .methodology {
+            padding: 4rem 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .method-text {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 2rem;
+        }
+
+        .method-visual {
+            flex: 1;
+            min-width: 300px;
+            background: var(--accent);
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">RAISONS PHARMA</div>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#methodology">Methodology</a>
+            <a href="#contact" class="btn">Get Insights</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>The Science Behind the Solution</h1>
+        <p>Raisons Pharma is a specialized venture combining clinical pharmacy with advanced market research. We turn data into health strategies.</p>
+        <a href="#contact" class="btn" style="background: white; color: var(--primary);">Start Your Research</a>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>Our Expertise</h2>
+        <p>Providing actionable intelligence for the pharmaceutical industry.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Market Feasibility</h3>
+                <p>Before launching a new pharmacy or product, validate your concept with our regional demand analysis and competitor mapping.</p>
+            </div>
+            <div class="card">
+                <h3>Consumer Behavior</h3>
+                <p>Understand why patients choose specific treatments. We analyze adherence patterns and purchasing habits.</p>
+            </div>
+            <div class="card">
+                <h3>Supply Chain Analytics</h3>
+                <p>Optimize inventory and distribution. We use predictive modeling to forecast drug shortages and demand spikes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="methodology">
+        <div class="method-text">
+            <h2>How We Research</h2>
+            <p>At Raisons Pharma, we don't guess. We calculate.</p>
+            <ul>
+                <li><strong>Data Aggregation:</strong> We compile anonymized data from retail and clinical sources.</li>
+                <li><strong>AI Analysis:</strong> Using machine learning to identify trends invisible to the naked eye.</li>
+                <li><strong>Strategic Reporting:</strong> Delivering clear, executive-level summaries for decision making.</li>
+            </ul>
+        </div>
+        <div class="method-visual">
+            [Data Visualization Graphic]
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>Ready to make data-driven decisions?</h3>
+        <p>Contact us at research@raisonspharma.com</p>
+        <p>&copy; 2023 Raisons Pharma Ventures. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
